@@ -5,15 +5,6 @@
 
 ---
 
-## Student Details
-
-| Field       | Details           |
-|-------------|-------------------|
-| **Name**    | Kanchan Thakur    |
-| **Roll No** | 24                |
-
----
-
 ## Problem Statement
 
 Misinformation and fake news have become a serious threat to public discourse, democracy, and trust in media. Manually identifying fake news at scale is impractical. This project addresses the problem of **binary text classification** — automatically determining whether a given news article is **Fake (0)** or **Real (1)** — using three different deep learning architectures trained on a large labeled news dataset.
@@ -103,7 +94,7 @@ GloVe Embedding (fine-tuned) → Bidirectional LSTM(64)
 📁 Fake_News_Detection/
 ├── Fake_News_Detection_Final.ipynb   # Main project notebook
 ├── README.md                          # This file
-└── video_explanation.mp4              # 8–10 min video walkthrough
+└── dataset            
 ```
 
 ---
